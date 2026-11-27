@@ -12,7 +12,6 @@ authors = [
     { name = "Shixuan Zhou", email = "202410190257@mail.scut.edu.cn" },
     { name = "Yi Xiang", email = "xiangyi@scut.edu.cn" },
     { name = "Kai Deng", email = "202310189366@mail.scut.edu.cn" },
-    { name = "Haining Wang", email = "hining0203@163.com" },
     { name = "Peng Song", email = "pengsong@ytu.edu.cn" },
 ]
 keywords = ["multi-view learning", "unsupervised feature selection", "clustering"]
