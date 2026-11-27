@@ -1,0 +1,55 @@
+{
+  "description": "SHA-256 checksums for verifying benchmark data files under the dataset root.",
+  "files": {
+    "mat/ORL.mat": {
+      "sha256": "304ea70b3c7a735130a8bc59b34f0ade69781d77cacdd69101e148a8a1f7f946",
+      "bytes": 2574820
+    },
+    "mat/MSRC.mat": {
+      "sha256": "b73b47fc8e729b9ef492364b569f3af950bbc53d522ce588e0970f8cfbf40ea6",
+      "bytes": 1114701
+    },
+    "mfeat/mfeat-fac.txt": {
+      "sha256": "83be9bc9fd50c6dd0b0532f6b6101956f1cf51c71b33f22d3f0cd2b5befb31b5",
+      "bytes": 2162000
+    },
+    "mfeat/mfeat-fou.txt": {
+      "sha256": "d2bed48a4d302efe77bd80d52e16a211e99efe6fee9baf1c28dcc199c43c50ad",
+      "bytes": 1826000
+    },
+    "mfeat/mfeat-kar.txt": {
+      "sha256": "db832668544497d0c06a2c1d1bfa0e17ba672812b7cfa6ed19f0941e19e1d7fa",
+      "bytes": 1922000
+    },
+    "mfeat/mfeat-mor.txt": {
+      "sha256": "8767b326d874f096de06d525a2df4e610f4e9dfe91e29c250d8a3054907e3b61",
+      "bytes": 182000
+    },
+    "mfeat/mfeat-pix.txt": {
+      "sha256": "70a1cd033add46614464a8740ddc23c3693765985bde52ccb6b702bff23b64f1",
+      "bytes": 1442000
+    },
+    "mfeat/mfeat-zer.txt": {
+      "sha256": "d4a0e302f2f61e823b906f78818c7c0ef078c0bbc23022affd6607d60ecfe4f3",
+      "bytes": 1318000
+    },
+    "leaves/100 leaves plant species/data_Mar_64.txt": {
+      "sha256": "d474bdc920250745942312eb8ccf745ff4b665a59952f073572cd73cb253ba59",
+      "bytes": 772930
+    },
+    "leaves/100 leaves plant species/data_Sha_64.txt": {
+      "sha256": "4490aaf3df084132c4a9d344de1b270691ce619b8f71e087b70b4d9ce6edf52d",
+      "bytes": 1136343
+    },
+    "leaves/100 leaves plant species/data_Tex_64.txt": {
+      "sha256": "f9d254df5c121fd7b40f32c7fd1ccd0cae5e1c98f59c7ab77dbf22422386b024",
+      "bytes": 678233
+    },
+    "mat/Caltech101-20.mat": {
+      "sha256": "71413df92d5446be9a12093a81db2629e8294c032e69d0991bfdd69b65cbdb36"
+    },
+    "mat/ALOI.mat": {
+      "sha256": "881eadc282966c16bb3b6b4cd795f851301fe78d5a8cda16d72e0808703ea105"
+    }
+  }
+}

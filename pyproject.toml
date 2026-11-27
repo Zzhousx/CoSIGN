@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosign"
+version = "1.0.0"
+description = "CoSIGN: Co-Signed Relation Fusion with Convex Support Allocation for Multi-View Unsupervised Feature Selection"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Shixuan Zhou", email = "202410190257@mail.scut.edu.cn" },
+    { name = "Yi Xiang", email = "xiangyi@scut.edu.cn" },
+    { name = "Kai Deng", email = "202310189366@mail.scut.edu.cn" },
+    { name = "Haining Wang", email = "hining0203@163.com" },
+    { name = "Peng Song", email = "pengsong@ytu.edu.cn" },
+]
+keywords = ["multi-view learning", "unsupervised feature selection", "clustering"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,52 @@
+mfeat:
+  n: 2000
+  C: 10
+  V: 6
+  dims: [216, 76, 64, 6, 240, 47]
+  D: 649
+  files: ["mfeat/mfeat-fac.txt", "mfeat/mfeat-fou.txt", "mfeat/mfeat-kar.txt",
+          "mfeat/mfeat-mor.txt", "mfeat/mfeat-pix.txt", "mfeat/mfeat-zer.txt"]
+leaves:
+  n: 1599
+  C: 100
+  V: 3
+  dims: [64, 64, 64]
+  D: 192
+  files: ["leaves/100 leaves plant species/data_Mar_64.txt",
+          "leaves/100 leaves plant species/data_Sha_64.txt",
+          "leaves/100 leaves plant species/data_Tex_64.txt"]
+orl:
+  n: 400
+  C: 40
+  V: 4
+  dims: [512, 59, 864, 254]
+  D: 1689
+  files: ["mat/ORL.mat"]
+msrc:
+  n: 210
+  C: 7
+  V: 5
+  dims: [24, 576, 512, 256, 254]
+  D: 1622
+  files: ["mat/MSRC.mat"]
+caltech101_20:
+  n: 2386
+  C: 20
+  V: 6
+  dims: [48, 40, 254, 1984, 512, 928]
+  D: 3766
+  files: ["mat/Caltech101-20.mat"]
+yale:
+  n: 165
+  C: 15
+  V: 3
+  dims: [4096, 3304, 6750]
+  D: 14150
+  files: ["mat/Yale.mat"]
+aloi100:
+  n: 10800
+  C: 100
+  V: 4
+  dims: [77, 13, 64, 125]
+  D: 279
+  files: ["mat/ALOI.mat"]

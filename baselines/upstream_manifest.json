@@ -1,0 +1,75 @@
+{
+  "note": "Third-party baseline provenance for the ten comparators reported in the CoSIGN manuscript. No upstream MATLAB source is vendored into this repository; licenses of the upstream repositories apply to their own code.",
+  "main_paper_baselines": {
+    "scmvfs": {
+      "name": "SCMvFS",
+      "type": "multi-view",
+      "upstream_url": "https://github.com/HdTgon/2023-ESWA-SCMvFS",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "gdfs": {
+      "name": "GDFS",
+      "type": "multi-view",
+      "upstream_url": "https://github.com/xyw0111/2025-GDFS",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "mesa": {
+      "name": "MESA (MV-UFS-TSLR)",
+      "type": "multi-view",
+      "upstream_url": "https://github.com/zjnuwmy1/MV-UFS-TSLR",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "cdmvfs": {
+      "name": "CDMvFS",
+      "type": "multi-view",
+      "upstream_url": "https://github.com/HdTgon/2023-INS-CDMvFS",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "teruimufs": {
+      "name": "TERUIMUFS",
+      "type": "multi-view",
+      "upstream_url": "https://github.com/leungmanfai/TERUIMUFS",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "sdfs": {
+      "name": "SDFS",
+      "type": "multi-view",
+      "upstream_url": "https://github.com/Zzhousx/SDFS",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "hbgof": {
+      "name": "HBGOF",
+      "type": "multi-view",
+      "upstream_url": "https://github.com/xiadongcs/HBGOF",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "emufs": {
+      "name": "EMUFS",
+      "type": "multi-view",
+      "implementation": "experiments/baselines/run_emufs.py",
+      "runtime": "Python",
+      "note": "Independent paper-based implementation following Zhang et al. (IJCAI 2024)."
+    },
+    "lapscore": {
+      "name": "Laplacian Score",
+      "type": "single-view",
+      "upstream_url": "https://github.com/CAU-AIR-Lab/DUFS",
+      "runtime": "MATLAB",
+      "vendored": false
+    },
+    "srcfs": {
+      "name": "SRCFS",
+      "type": "single-view",
+      "upstream_url": "https://github.com/huangdonghere/SRCFS",
+      "runtime": "MATLAB",
+      "vendored": false
+    }
+  }
+}

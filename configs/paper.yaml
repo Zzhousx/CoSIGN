@@ -1,0 +1,30 @@
+method:
+  name: CoSIGN
+  knn_k: 10
+  epsilon: 1.0e-6
+  eps_std: 1.0e-12
+  corroboration: "c*(c-1)/(V*(V-1))"
+  target: "centered spectral structural target from top-C eigenvectors of normalized corroborated graph"
+  solver: "cholesky + lawson-hanson nnls (with working-set active pricing for large D)"
+  nnls_maxiter_factor: 50
+  ranking: "sqrt(s*) desc; zero supports by KKT deficit asc; index asc"
+budgets:
+  utility_fractions: [0.1, 0.2, 0.3, 0.5]
+  rule: "per-view m_v = max(1, floor(f*d_v + 0.5))"
+evaluation:
+  kmeans_seeds: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  n_init: 100
+  metrics: [ACC, NMI, ARI]
+reliability:
+  datasets: [mfeat, leaves, orl, msrc, caltech101_20]
+  perturb:
+    retain_prob: 0.9
+    noise_sd_factor: 0.1
+    restandardize: true
+  stab_R: 2
+  trust_probes_P: 20
+  bootstrap: 2000
+  bootstrap_seed: 20240
+ablations:
+  variants: [primary, A1_align, A2_single, A3_vote]
+  budget: 0.3
